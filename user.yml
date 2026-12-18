@@ -1,0 +1,5 @@
+JANE_DOE:
+  login_name: jane.doe@company.com
+  business_roles:
+    - DATA_ANALYST
+  default_warehouse: ANALYTICS_WH

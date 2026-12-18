@@ -1,0 +1,6 @@
+text: |-
+  SELECT
+    user_id,
+    username
+  FROM users_demo
+  WHERE username IS NOT NULL

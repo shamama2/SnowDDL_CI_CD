@@ -1,0 +1,11 @@
+CORE_READER_TECH_ROLE:
+  grants:
+    DATABASE:USAGE:
+      - SNOWDDL_DB
+    SCHEMA:USAGE:
+      - SNOWDDL_DB.CORE
+    WAREHOUSE:USAGE:
+      - ANALYTICS_WH
+  future_grants:
+    TABLE:SELECT:
+      - SNOWDDL_DB.CORE
