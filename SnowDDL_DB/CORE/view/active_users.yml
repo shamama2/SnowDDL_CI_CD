@@ -1,6 +1,5 @@
 text: |-
   SELECT
-    user_id,
-    username
+    user_id
   FROM users_demo
   WHERE username IS NOT NULL
