@@ -25,7 +25,7 @@ jobs:
       - name: Install SnowDDL
         run: pip install snowddl
       - name: Run SnowDDL Plan (CI Dry Run)
-        run: snowddl -c . --env-prefix CICD_DEMO plan
+        run: snowddl -c ./ --env-prefix CICD_DEMO plan
 
   snowddl_apply:
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
@@ -45,4 +45,4 @@ jobs:
       - name: Install SnowDDL
         run: pip install snowddl
       - name: Run SnowDDL Apply (CD Deploy)
-        run: snowddl -c . --env-prefix CICD_DEMO apply
+        run: snowddl -c ./ --env-prefix CICD_DEMO apply
